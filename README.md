@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/sonaa1107/DSA_SHEET/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/sonaa1107/DSA_SHEET/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/sonaa1107/DSA_SHEET/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/sonaa1107/DSA_SHEET/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/sonaa1107/DSA_SHEET/tree/master/0347-top-k-frequent-elements) |
 | [0403-frog-jump](https://github.com/sonaa1107/DSA_SHEET/tree/master/0403-frog-jump) |
 | [0435-non-overlapping-intervals](https://github.com/sonaa1107/DSA_SHEET/tree/master/0435-non-overlapping-intervals) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/sonaa1107/DSA_SHEET/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/sonaa1107/DSA_SHEET/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sonaa1107/DSA_SHEET/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0322-coin-change](https://github.com/sonaa1107/DSA_SHEET/tree/master/0322-coin-change) |
 | [0403-frog-jump](https://github.com/sonaa1107/DSA_SHEET/tree/master/0403-frog-jump) |
 | [0435-non-overlapping-intervals](https://github.com/sonaa1107/DSA_SHEET/tree/master/0435-non-overlapping-intervals) |
 | [0940-distinct-subsequences-ii](https://github.com/sonaa1107/DSA_SHEET/tree/master/0940-distinct-subsequences-ii) |
@@ -285,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sonaa1107/DSA_SHEET/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sonaa1107/DSA_SHEET/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0322-coin-change](https://github.com/sonaa1107/DSA_SHEET/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/sonaa1107/DSA_SHEET/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sonaa1107/DSA_SHEET/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/sonaa1107/DSA_SHEET/tree/master/0662-maximum-width-of-binary-tree) |
@@ -426,4 +429,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sonaa1107/DSA_SHEET/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0686-repeated-string-match](https://github.com/sonaa1107/DSA_SHEET/tree/master/0686-repeated-string-match) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/sonaa1107/DSA_SHEET/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/sonaa1107/DSA_SHEET/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
