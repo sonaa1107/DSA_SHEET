@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/sonaa1107/DSA_SHEET/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/sonaa1107/DSA_SHEET/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/sonaa1107/DSA_SHEET/tree/master/0322-coin-change) |
+| [0334-increasing-triplet-subsequence](https://github.com/sonaa1107/DSA_SHEET/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/sonaa1107/DSA_SHEET/tree/master/0347-top-k-frequent-elements) |
 | [0403-frog-jump](https://github.com/sonaa1107/DSA_SHEET/tree/master/0403-frog-jump) |
 | [0435-non-overlapping-intervals](https://github.com/sonaa1107/DSA_SHEET/tree/master/0435-non-overlapping-intervals) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/sonaa1107/DSA_SHEET/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/sonaa1107/DSA_SHEET/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/sonaa1107/DSA_SHEET/tree/master/0179-largest-number) |
+| [0334-increasing-triplet-subsequence](https://github.com/sonaa1107/DSA_SHEET/tree/master/0334-increasing-triplet-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/sonaa1107/DSA_SHEET/tree/master/0435-non-overlapping-intervals) |
 | [0605-can-place-flowers](https://github.com/sonaa1107/DSA_SHEET/tree/master/0605-can-place-flowers) |
 | [1710-maximum-units-on-a-truck](https://github.com/sonaa1107/DSA_SHEET/tree/master/1710-maximum-units-on-a-truck) |
@@ -440,4 +442,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/sonaa1107/DSA_SHEET/tree/master/0322-coin-change) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/sonaa1107/DSA_SHEET/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
